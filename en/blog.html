@@ -3,39 +3,99 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SEO & Copywriting Blog | WordCount Pro</title>
-    <meta name="description" content="Articles, guides, and tips on SEO, copywriting, readability formulas, and social media limits.">
-    
+    <title>SEO & Writing Blog | WordCount Pro</title>
+    <meta name="description" content="Expert guides on word count, SEO, social media limits, and writing productivity for content creators and writers.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400..800;1,400..800&family=Syne:wght@400..800&display=swap" rel="stylesheet">
-    
     <link rel="stylesheet" href="../styles.css">
-    
-    <!-- Google AdSense -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9029981012128379" crossorigin="anonymous"></script>
     <link rel="canonical" href="https://textcounter.online/en/blog.html">
     <link rel="alternate" hreflang="en" href="https://textcounter.online/en/blog.html">
     <link rel="alternate" hreflang="es" href="https://textcounter.online/blog.html">
     <link rel="alternate" hreflang="x-default" href="https://textcounter.online/en/blog.html">
-    <meta property="og:title" content="SEO & Copywriting Blog | WordCount Pro">
-    <meta property="og:description" content="Articles, guides, and tips on SEO, copywriting, readability formulas, and social media limits.">
+    <meta property="og:title" content="SEO & Writing Blog | WordCount Pro">
+    <meta property="og:description" content="Expert guides on word count, SEO and writing productivity for content creators.">
     <meta property="og:url" content="https://textcounter.online/en/blog.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="WordCount Pro">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="SEO & Copywriting Blog | WordCount Pro">
-    <meta name="twitter:description" content="Articles, guides, and tips on SEO, copywriting, readability formulas, and social media limits.">
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "name": "SEO & Copywriting Blog",
-      "url": "https://textcounter.online/en/blog.html",
-      "inLanguage": "en",
-      "publisher": {"@type": "Organization", "name": "WordCount Pro", "url": "https://textcounter.online"}
-    }
+    {"@context":"https://schema.org","@type":"Blog","name":"WordCount Pro Blog","url":"https://textcounter.online/en/blog.html","inLanguage":"en","publisher":{"@type":"Organization","name":"WordCount Pro","url":"https://textcounter.online"}}
     </script>
+    <style>
+        .blog-hero {
+            background: linear-gradient(135deg, rgba(108,99,255,0.15) 0%, rgba(168,85,247,0.1) 100%);
+            border: 1px solid rgba(108,99,255,0.2);
+            border-radius: 20px;
+            padding: 3rem;
+            margin-bottom: 3rem;
+            position: relative;
+            overflow: hidden;
+        }
+        .blog-hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(108,99,255,0.15) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        .blog-hero h1 {
+            font-family: 'Syne', sans-serif;
+            font-size: 2.8rem;
+            font-weight: 800;
+            margin: 0 0 1rem 0;
+            background: linear-gradient(135deg, #fff 0%, rgba(108,99,255,1) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .blog-hero p { font-size: 1.15rem; color: var(--text-secondary); margin: 0; max-width: 600px; line-height: 1.7; }
+        .blog-stats { display: flex; gap: 2rem; margin-top: 2rem; flex-wrap: wrap; }
+        .blog-stat { display: flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; color: var(--text-secondary); }
+        .blog-stat strong { color: var(--primary-color); }
+        .category-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: 'Syne', sans-serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: white;
+            margin: 2.5rem 0 1.5rem 0;
+            padding-bottom: 0.75rem;
+            border-bottom: 1px solid rgba(108,99,255,0.3);
+            width: 100%;
+        }
+        .category-icon { width: 32px; height: 32px; background: linear-gradient(135deg, var(--primary-color), #a855f7); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1rem; }
+        .articles-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1.5rem; margin-bottom: 1rem; }
+        .article-card {
+            background: var(--surface-color);
+            border: 1px solid rgba(255,255,255,0.07);
+            border-radius: 16px;
+            padding: 1.75rem;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .article-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--primary-color), #a855f7); opacity: 0; transition: opacity 0.2s ease; }
+        .article-card:hover { transform: translateY(-4px); border-color: rgba(108,99,255,0.4); box-shadow: 0 12px 40px rgba(108,99,255,0.15); }
+        .article-card:hover::before { opacity: 1; }
+        .card-tag { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--primary-color); background: rgba(108,99,255,0.12); padding: 0.3rem 0.7rem; border-radius: 20px; width: fit-content; }
+        .card-title { font-family: 'Syne', sans-serif; font-size: 1.15rem; font-weight: 700; color: white; margin: 0; line-height: 1.4; }
+        .card-desc { font-size: 0.9rem; color: var(--text-secondary); margin: 0; line-height: 1.6; flex: 1; }
+        .card-meta { display: flex; align-items: center; justify-content: space-between; font-size: 0.8rem; color: var(--text-secondary); padding-top: 0.75rem; border-top: 1px solid rgba(255,255,255,0.05); }
+        .card-arrow { color: var(--primary-color); font-size: 1.1rem; transition: transform 0.2s ease; }
+        .article-card:hover .card-arrow { transform: translateX(4px); }
+    </style>
 </head>
 <body>
     <header class="site-header">
@@ -52,95 +112,140 @@
         </div>
     </header>
 
-    <main class="main-content" style="max-width: 1000px; margin: 4rem auto; padding: 0 2rem;">
-        <section class="deep-analysis">
-            <h1>Blog: SEO & Writing Tips</h1>
-            <p style="margin-bottom: 3rem; color: var(--text-secondary); font-size: 1.1rem;">Learn how to optimize your texts to rank on Google and capture your readers' attention.</p>
-            
-                <h2 style="margin-top: 2rem; margin-bottom: 1.5rem; font-family: 'Syne', sans-serif; border-bottom: 2px solid var(--surface-light); padding-bottom: 0.5rem;">SEO & Copywriting</h2>
-                <div class="steps-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); margin-bottom: 3rem;">
-                    <a href="articulos/seo-densidad.html" style="text-decoration: none; color: inherit;">
-                        <div class="step-card fade-in-section" style="cursor: pointer; height: 100%;">
-                            <h3>Keyword Density</h3>
-                            <p>Discover how keyword density affects your ranking and learn to avoid the dreaded keyword stuffing.</p>
-                        </div>
-                    </a>
-                    <a href="articulos/legibilidad.html" style="text-decoration: none; color: inherit;">
-                        <div class="step-card fade-in-section" style="cursor: pointer; height: 100%;">
-                            <h3>Flesch-Kincaid Formula</h3>
-                            <p>Learn how to calculate and improve the reading ease of your texts using the Flesch-Kincaid test.</p>
-                        </div>
-                    </a>
-                    <a href="articulos/reading-time.html" style="text-decoration: none; color: inherit;">
-                        <div class="step-card fade-in-section" style="cursor: pointer; height: 100%;">
-                            <h3>How to Calculate Reading Time</h3>
-                            <p>Discover why displaying estimated reading time is a psychological strategy that reduces bounce rates.</p>
-                        </div>
-                    </a>
-                    <a href="articulos/blog-post-length-adsense.html" style="text-decoration: none; color: inherit;">
-                        <div class="step-card fade-in-section" style="cursor: pointer; height: 100%;">
-                            <h3>Ideal Post Length for AdSense</h3>
-                            <p>Discover how many words your blog post should have to maximize Google AdSense RPM revenue.</p>
-                        </div>
-                    </a>
-                </div>
+    <main class="main-content" style="max-width: 1100px; margin: 3rem auto; padding: 0 2rem;">
 
-                <h2 style="margin-top: 2rem; margin-bottom: 1.5rem; font-family: 'Syne', sans-serif; border-bottom: 2px solid var(--surface-light); padding-bottom: 0.5rem;">Social Media</h2>
-                <div class="steps-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); margin-bottom: 3rem;">
-                    <a href="articulos/limites-sociales.html" style="text-decoration: none; color: inherit;">
-                        <div class="step-card fade-in-section" style="cursor: pointer; height: 100%;">
-                            <h3>General Social Limits</h3>
-                            <p>From X's 280 characters to Instagram's 2200. Discover the ideal size of a post.</p>
-                        </div>
-                    </a>
-                    <a href="articulos/instagram-limits.html" style="text-decoration: none; color: inherit;">
-                        <div class="step-card fade-in-section" style="cursor: pointer; height: 100%;">
-                            <h3>Instagram Limits 2026</h3>
-                            <p>Learn the exact character limits for posts, bios, and reels, and how to optimize them.</p>
-                        </div>
-                    </a>
-                    <a href="articulos/tiktok-hashtags.html" style="text-decoration: none; color: inherit;">
-                        <div class="step-card fade-in-section" style="cursor: pointer; height: 100%;">
-                            <h3>TikTok Hashtag Strategy</h3>
-                            <p>Discover the character limit in descriptions and the exact hashtag strategy for the FYP.</p>
-                        </div>
-                    </a>
-                </div>
+        <div class="blog-hero">
+            <h1>The Word Count Expert Blog</h1>
+            <p>Technical guides and real strategies for writers, content creators, and SEO professionals who need to master the craft of text.</p>
+            <div class="blog-stats">
+                <div class="blog-stat"><strong>10</strong> published articles</div>
+                <div class="blog-stat"><strong>3</strong> specialized categories</div>
+                <div class="blog-stat"><strong>ES / EN</strong> available</div>
+            </div>
+        </div>
 
-                <h2 style="margin-top: 2rem; margin-bottom: 1.5rem; font-family: 'Syne', sans-serif; border-bottom: 2px solid var(--surface-light); padding-bottom: 0.5rem;">Productivity & Tools</h2>
-                <div class="steps-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
-                    <a href="articulos/college-essay-word-count.html" style="text-decoration: none; color: inherit;">
-                        <div class="step-card fade-in-section" style="cursor: pointer; height: 100%;">
-                            <h3>College Essay Word Count</h3>
-                            <p>Complete guide on the ideal length of a college essay and how to structure it correctly.</p>
-                        </div>
-                    </a>
-                    <a href="articulos/write-1000-words-day.html" style="text-decoration: none; color: inherit;">
-                        <div class="step-card fade-in-section" style="cursor: pointer; height: 100%;">
-                            <h3>How to Write 1000 Words a Day</h3>
-                            <p>Proven productivity techniques to beat the blank page and write consistently every day.</p>
-                        </div>
-                    </a>
-                    <a href="articulos/characters-vs-words.html" style="text-decoration: none; color: inherit;">
-                        <div class="step-card fade-in-section" style="cursor: pointer; height: 100%;">
-                            <h3>Characters vs. Words</h3>
-                            <p>Learn the technical difference and when you should prioritize each metric for SEO.</p>
-                        </div>
-                    </a>
+        <div class="ad-slot" style="margin-bottom: 2rem;">
+            <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9029981012128379" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
+            <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- CATEGORY 1 -->
+        <div class="category-label">
+            <div class="category-icon">📈</div>
+            SEO &amp; Copywriting
+        </div>
+        <div class="articles-grid">
+            <a href="articulos/seo-densidad.html" class="article-card">
+                <span class="card-tag">📊 Technical SEO</span>
+                <h2 class="card-title">Keyword Density: The 2026 Technical Guide</h2>
+                <p class="card-desc">How keyword density affects your real ranking, when Google penalizes you for stuffing, and how to calibrate the right percentage with data.</p>
+                <div class="card-meta">
+                    <span>⏱ 5 min read</span>
+                    <span class="card-arrow">→</span>
                 </div>
-        </section>
-        
-        <div class="ad-slot" style="margin-top: 4rem;">
-            <span>Advertisement</span>
-            <ins class="adsbygoogle"
-                 style="display:block"
-                 data-ad-client="ca-pub-9029981012128379"
-                 data-ad-slot="auto"
-                 data-ad-format="auto"
-                 data-full-width-responsive="true"></ins>
-            <script>
-                 (adsbygoogle = window.adsbygoogle || []).push({});
-            </script>
+            </a>
+            <a href="articulos/legibilidad.html" class="article-card">
+                <span class="card-tag">📖 Readability</span>
+                <h2 class="card-title">Flesch-Kincaid Formula: Text Google Understands</h2>
+                <p class="card-desc">Master the readability test most used by the publishing world and learn to calculate and interpret your score for SEO success.</p>
+                <div class="card-meta">
+                    <span>⏱ 4 min read</span>
+                    <span class="card-arrow">→</span>
+                </div>
+            </a>
+            <a href="articulos/reading-time.html" class="article-card">
+                <span class="card-tag">⏱ Blog UX</span>
+                <h2 class="card-title">Reading Time: The Metric That Kills Bounce Rates</h2>
+                <p class="card-desc">Why showing "4 min read" is a psychological decision that improves dwell time and your AdSense quality assessment score.</p>
+                <div class="card-meta">
+                    <span>⏱ 4 min read</span>
+                    <span class="card-arrow">→</span>
+                </div>
+            </a>
+            <a href="articulos/blog-post-length-adsense.html" class="article-card">
+                <span class="card-tag">💰 AdSense RPM</span>
+                <h2 class="card-title">How Many Words to Maximize Your AdSense RPM?</h2>
+                <p class="card-desc">The exact word count that signals to Google to activate its premium advertisers and spike your revenue per thousand visits.</p>
+                <div class="card-meta">
+                    <span>⏱ 5 min read</span>
+                    <span class="card-arrow">→</span>
+                </div>
+            </a>
+        </div>
+
+        <!-- CATEGORY 2 -->
+        <div class="category-label">
+            <div class="category-icon">📱</div>
+            Social Media &amp; Limits
+        </div>
+        <div class="articles-grid">
+            <a href="articulos/limites-sociales.html" class="article-card">
+                <span class="card-tag">🌐 All Platforms</span>
+                <h2 class="card-title">Social Media Character Limits 2026</h2>
+                <p class="card-desc">Master table with exact limits for Twitter/X, Instagram, TikTok, LinkedIn and YouTube — plus the optimal strategy for each platform.</p>
+                <div class="card-meta">
+                    <span>⏱ 5 min read</span>
+                    <span class="card-arrow">→</span>
+                </div>
+            </a>
+            <a href="articulos/instagram-limits.html" class="article-card">
+                <span class="card-tag">📸 Instagram</span>
+                <h2 class="card-title">Instagram Limits 2026: Bio, Posts & Reels</h2>
+                <p class="card-desc">The 125 most important characters on Instagram and how Meta's algorithm measures "time on post" to amplify your organic reach.</p>
+                <div class="card-meta">
+                    <span>⏱ 4 min read</span>
+                    <span class="card-arrow">→</span>
+                </div>
+            </a>
+            <a href="articulos/tiktok-hashtags.html" class="article-card">
+                <span class="card-tag">🎵 TikTok SEO</span>
+                <h2 class="card-title">TikTok Hashtags: The 3-5 Formula for the FYP</h2>
+                <p class="card-desc">Why 30 hashtags tank your reach on TikTok and the semantic density strategy that ByteDance's algorithm uses to index your videos.</p>
+                <div class="card-meta">
+                    <span>⏱ 4 min read</span>
+                    <span class="card-arrow">→</span>
+                </div>
+            </a>
+        </div>
+
+        <!-- CATEGORY 3 -->
+        <div class="category-label">
+            <div class="category-icon">✍️</div>
+            Productivity &amp; Writing
+        </div>
+        <div class="articles-grid">
+            <a href="articulos/college-essay-word-count.html" class="article-card">
+                <span class="card-tag">🎓 Academic</span>
+                <h2 class="card-title">College Essay Word Count: The Real 10% Rule</h2>
+                <p class="card-desc">The 10% tolerance professors actually apply, the P.I.E. paragraph structure, and how to precisely calculate the length of your essay.</p>
+                <div class="card-meta">
+                    <span>⏱ 5 min read</span>
+                    <span class="card-arrow">→</span>
+                </div>
+            </a>
+            <a href="articulos/write-1000-words-day.html" class="article-card">
+                <span class="card-tag">⚡ Productivity</span>
+                <h2 class="card-title">How to Write 1,000 Words a Day Without Writer's Block</h2>
+                <p class="card-desc">The 3-phase system professional authors use to beat cognitive friction and produce 1,000 quality words in 25 focused minutes.</p>
+                <div class="card-meta">
+                    <span>⏱ 4 min read</span>
+                    <span class="card-arrow">→</span>
+                </div>
+            </a>
+            <a href="articulos/characters-vs-words.html" class="article-card">
+                <span class="card-tag">🔬 Technical</span>
+                <h2 class="card-title">Characters vs. Words: When to Use Each Metric</h2>
+                <p class="card-desc">The technical difference between memory bytes and semantic units, with concrete use cases for SEO, databases, and UI/UX design.</p>
+                <div class="card-meta">
+                    <span>⏱ 4 min read</span>
+                    <span class="card-arrow">→</span>
+                </div>
+            </a>
+        </div>
+
+        <div class="ad-slot" style="margin-top: 3rem;">
+            <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9029981012128379" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
+            <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
         </div>
     </main>
 
