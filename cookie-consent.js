@@ -7,9 +7,9 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 
 function showCookieBanner() {
-    // Detect language based on path
+    // Use absolute paths to avoid 404s when the banner is loaded on nested pages like /articulos/
     const isEn = window.location.pathname.includes('/en/');
-    const privacyLink = isEn ? 'privacy.html' : 'privacy.html'; // Assuming relative paths handle this
+    const privacyLink = isEn ? '/en/privacy.html' : '/privacy.html';
     
     const textES = `🍪 <strong>Usamos cookies</strong> para mejorar tu experiencia y servir anuncios personalizados (AdSense). <a href="${privacyLink}" style="color: var(--primary-color); text-decoration: underline;">Más información</a>`;
     const textEN = `🍪 <strong>We use cookies</strong> to improve your experience and serve personalized ads (AdSense). <a href="${privacyLink}" style="color: var(--primary-color); text-decoration: underline;">Learn more</a>`;
