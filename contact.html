@@ -22,20 +22,256 @@
     <meta property="og:url" content="https://textcounter.online/contact.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="WordCount Pro">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Contacto | WordCount Pro">
-    <meta name="twitter:description" content="Ponte en contacto con el equipo de WordCount Pro para soporte, sugerencias o consultas comerciales.">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebPage",
-      "name": "Contacto",
+      "@type": "ContactPage",
+      "name": "Contacto — WordCount Pro",
       "url": "https://textcounter.online/contact.html",
       "inLanguage": "es",
       "publisher": {"@type": "Organization", "name": "WordCount Pro", "url": "https://textcounter.online"}
     }
     </script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9029981012128379" crossorigin="anonymous"></script>
+
+    <style>
+        /* ── Estilos del Formulario de Contacto ── */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 2.5rem;
+            align-items: start;
+            margin-top: 2rem;
+        }
+
+        @media (max-width: 700px) {
+            .contact-grid { grid-template-columns: 1fr; }
+        }
+
+        .contact-info-card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--border-radius-md);
+            padding: 2rem;
+        }
+
+        .contact-info-card h3 {
+            font-family: var(--font-heading);
+            margin-top: 0;
+            margin-bottom: 1.5rem;
+            color: var(--text-primary);
+        }
+
+        .info-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .info-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 8px;
+            background: rgba(108, 99, 255, 0.12);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            color: var(--accent-light);
+        }
+
+        .info-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-muted);
+            margin-bottom: 0.2rem;
+        }
+
+        .info-value {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .info-value a {
+            color: var(--accent-light);
+            text-decoration: none;
+        }
+
+        .response-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid rgba(16, 185, 129, 0.25);
+            color: #10b981;
+            padding: 0.4rem 0.9rem;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-top: 0.25rem;
+        }
+
+        /* ── Formulario ── */
+        .contact-form-card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--border-radius-md);
+            padding: 2rem;
+        }
+
+        .contact-form-card h2 {
+            font-family: var(--font-heading);
+            font-size: 1.4rem;
+            margin-top: 0;
+            margin-bottom: 1.75rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.25rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+            margin-bottom: 0.5rem;
+        }
+
+        .form-group label span.required {
+            color: var(--accent-light);
+            margin-left: 0.2rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--glass-border);
+            border-radius: 8px;
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            font-size: 0.95rem;
+            padding: 0.75rem 1rem;
+            box-sizing: border-box;
+            transition: border-color 0.2s, box-shadow 0.2s;
+            outline: none;
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: var(--text-muted);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--accent-color);
+            box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.15);
+        }
+
+        .form-group select option {
+            background: #1a1a2e;
+            color: var(--text-primary);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 130px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        @media (max-width: 500px) {
+            .form-row { grid-template-columns: 1fr; }
+        }
+
+        .btn-submit {
+            width: 100%;
+            background: var(--accent-color);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-family: var(--font-body);
+            font-size: 1rem;
+            font-weight: 700;
+            padding: 0.85rem 1.5rem;
+            cursor: pointer;
+            transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .btn-submit:hover {
+            background: #5a52d5;
+            box-shadow: var(--shadow-glow);
+            transform: translateY(-1px);
+        }
+
+        .btn-submit:active {
+            transform: translateY(0);
+        }
+
+        .btn-submit:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        /* ── Estado de confirmación ── */
+        .form-success {
+            display: none;
+            text-align: center;
+            padding: 2.5rem 1rem;
+        }
+
+        .form-success .success-icon {
+            width: 64px;
+            height: 64px;
+            background: rgba(16, 185, 129, 0.12);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.25rem;
+            color: #10b981;
+        }
+
+        .form-success h3 {
+            font-family: var(--font-heading);
+            color: var(--text-primary);
+            margin: 0 0 0.5rem;
+        }
+
+        .form-success p {
+            color: var(--text-secondary);
+            margin: 0;
+        }
+
+        .privacy-note {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            margin-top: 0.75rem;
+            text-align: center;
+            line-height: 1.5;
+        }
+
+        .privacy-note a {
+            color: var(--accent-light);
+            text-decoration: none;
+        }
+    </style>
 </head>
 <body>
     <header class="site-header">
@@ -53,29 +289,129 @@
         </div>
     </header>
 
-    <main class="main-content" style="max-width: 800px; margin: 4rem auto; padding: 0 2rem;">
-        <section class="deep-analysis">
-            <h1>Contacto</h1>
-            <p style="margin-bottom: 2rem;">¿Tienes sugerencias, encontraste un error o deseas colaborar? Estaremos encantados de escucharte.</p>
-            
-            <div class="analysis-card">
-                <h3>Vías de contacto corporativo</h3>
-                <p>Para consultas generales, soporte técnico o asuntos de prensa, puedes comunicarte con nuestro equipo editorial y de desarrollo:</p>
-                <div style="background: rgba(108, 99, 255, 0.1); border: 1px solid rgba(108, 99, 255, 0.3); padding: 1rem; border-radius: 8px; margin: 1rem 0; font-family: monospace; font-size: 1.1rem; text-align: center;">
-                    oihanmora@gmail.com
-                </div>
-                <p>Intentamos responder a todas las consultas legítimas en un plazo de 24 a 48 horas hábiles.</p>
+    <main class="main-content" style="max-width: 960px; margin: 4rem auto; padding: 0 2rem;">
+        <section>
+            <h1 style="font-family: var(--font-heading); font-size: 2.4rem; margin-bottom: 0.5rem;">Contacto</h1>
+            <p style="color: var(--text-secondary); font-size: 1.05rem; margin-bottom: 0;">¿Tienes una pregunta, encontraste un error o quieres colaborar? Escríbenos.</p>
 
-                <h3 style="margin-top: 2rem;">Sede Principal</h3>
-                <p style="color: var(--text-secondary); line-height: 1.6;">
-                    <strong>TextCounter Media Ltd.</strong><br>
-                    123 Innovation Drive, Suite 400<br>
-                    Tech District, Madrid 28001<br>
-                    España
-                </p>
-                
-                <h3 style="margin-top: 2rem;">Soporte Técnico</h3>
-                <p>Si experimentas problemas con la aplicación, asegúrate de indicarnos en el correo qué navegador web y dispositivo estás utilizando para que podamos reproducir y solucionar el error más rápidamente.</p>
+            <div class="contact-grid">
+
+                <!-- Info lateral izquierda -->
+                <div class="contact-info-card">
+                    <h3>Información de contacto</h3>
+
+                    <div class="info-row">
+                        <div class="info-icon">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <div>
+                            <div class="info-label">Email</div>
+                            <div class="info-value"><a href="mailto:oihanmora@gmail.com">oihanmora@gmail.com</a></div>
+                            <div class="response-badge">
+                                <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg>
+                                Respuesta en 24–48h
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-row">
+                        <div class="info-icon">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        </div>
+                        <div>
+                            <div class="info-label">Horario</div>
+                            <div class="info-value">Lunes a Viernes<br>9:00 – 18:00 CET</div>
+                        </div>
+                    </div>
+
+                    <div class="info-row">
+                        <div class="info-icon">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div>
+                            <div class="info-label">Sede</div>
+                            <div class="info-value">País Vasco, España</div>
+                        </div>
+                    </div>
+
+                    <hr style="border: none; border-top: 1px solid var(--glass-border); margin: 1.5rem 0;">
+
+                    <div style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6;">
+                        <strong style="color: var(--text-primary);">Motivos de contacto frecuentes:</strong>
+                        <ul style="margin: 0.75rem 0 0 1.25rem; padding: 0; line-height: 2;">
+                            <li>Soporte técnico / bug en la herramienta</li>
+                            <li>Sugerencia de nueva función</li>
+                            <li>Colaboración editorial o invitado del blog</li>
+                            <li>Consulta legal / privacidad</li>
+                            <li>Asuntos de prensa</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Formulario -->
+                <div class="contact-form-card">
+                    <h2>Envíanos un mensaje</h2>
+
+                    <!-- Estado de éxito (oculto por defecto) -->
+                    <div class="form-success" id="form-success">
+                        <div class="success-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                        </div>
+                        <h3>¡Mensaje enviado!</h3>
+                        <p>Te responderemos en 24–48 horas hábiles. Gracias por escribirnos.</p>
+                    </div>
+
+                    <!--
+                        INSTRUCCIONES FORMSPREE:
+                        1. Ve a https://formspree.io y regístrate con tu email
+                        2. Crea un nuevo formulario ("New Form")
+                        3. Copia el endpoint que te dan (ej: https://formspree.io/f/abcdefgh)
+                        4. Sustituye "YOUR_FORM_ID" de abajo por ese ID (solo la parte después de /f/)
+                    -->
+                    <form id="contact-form" action="https://formspree.io/f/xwvyqoon" method="POST" novalidate>
+                        <!-- Campo anti-spam honeypot oculto -->
+                        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contact-name">Nombre <span class="required">*</span></label>
+                                <input type="text" id="contact-name" name="name" placeholder="Tu nombre" required autocomplete="name">
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email">Email <span class="required">*</span></label>
+                                <input type="email" id="contact-email" name="email" placeholder="tu@email.com" required autocomplete="email">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-subject">Motivo del contacto <span class="required">*</span></label>
+                            <select id="contact-subject" name="subject" required>
+                                <option value="" disabled selected>Selecciona una opción...</option>
+                                <option value="Soporte técnico / bug">🐛 Soporte técnico / bug</option>
+                                <option value="Sugerencia de función">💡 Sugerencia de nueva función</option>
+                                <option value="Colaboración editorial">✍️ Colaboración editorial / blog</option>
+                                <option value="Privacidad / datos">🔒 Privacidad o datos personales</option>
+                                <option value="Asuntos de prensa">📰 Asuntos de prensa</option>
+                                <option value="Otro">💬 Otro</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-message">Mensaje <span class="required">*</span></label>
+                            <textarea id="contact-message" name="message" placeholder="Cuéntanos con detalle en qué podemos ayudarte..." required minlength="20"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-submit" id="btn-submit">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                            Enviar mensaje
+                        </button>
+
+                        <p class="privacy-note">
+                            Al enviar este formulario aceptas nuestra <a href="privacy.html">Política de Privacidad</a>. Tu email no se comparte con terceros.
+                        </p>
+                    </form>
+                </div>
+
             </div>
         </section>
     </main>
@@ -92,6 +428,63 @@
             <p>&copy; 2026 WordCount Pro. Todos los derechos reservados. | <a href="sitemap.xml" style="color:var(--text-muted);">Sitemap</a></p>
         </div>
     </footer>
-<script src="cookie-consent.js"></script>
+
+    <script>
+    const form = document.getElementById('contact-form');
+    const successMsg = document.getElementById('form-success');
+    const submitBtn = document.getElementById('btn-submit');
+
+    form.addEventListener('submit', async function(e) {
+        e.preventDefault();
+
+        // Validación básica
+        const name = document.getElementById('contact-name').value.trim();
+        const email = document.getElementById('contact-email').value.trim();
+        const subject = document.getElementById('contact-subject').value;
+        const message = document.getElementById('contact-message').value.trim();
+
+        if (!name || !email || !subject || message.length < 20) {
+            alert('Por favor, rellena todos los campos. El mensaje debe tener al menos 20 caracteres.');
+            return;
+        }
+
+        // Email básico check
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            alert('Por favor, introduce un email válido.');
+            return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="animation:spin 1s linear infinite"><line x1="12" y1="2" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="7.76" y2="7.76"/><line x1="16.24" y1="16.24" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="6" y2="12"/><line x1="18" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="7.76" y2="16.24"/><line x1="16.24" y1="7.76" x2="19.07" y2="4.93"/></svg> Enviando...';
+
+        try {
+            const response = await fetch(form.action, {
+                method: 'POST',
+                body: new FormData(form),
+                headers: { 'Accept': 'application/json' }
+            });
+
+            if (response.ok) {
+                form.style.display = 'none';
+                successMsg.style.display = 'block';
+            } else {
+                const data = await response.json();
+                alert(data.errors ? data.errors.map(e => e.message).join(', ') : 'Error al enviar. Intenta escribirnos directamente a oihanmora@gmail.com');
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg> Enviar mensaje';
+            }
+        } catch (err) {
+            alert('Sin conexión. Intenta más tarde o escríbenos a oihanmora@gmail.com');
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg> Enviar mensaje';
+        }
+    });
+    </script>
+
+    <style>
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    </style>
+
+    <script src="cookie-consent.js"></script>
 </body>
 </html>
