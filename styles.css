@@ -29,6 +29,12 @@
     
     --shadow-glow: 0 0 20px rgba(108, 99, 255, 0.15);
     --shadow-glow-strong: 0 0 30px rgba(167, 139, 250, 0.3);
+
+    /* Aliases usados en artículos y páginas secundarias */
+    --primary-color: #6C63FF;
+    --surface-color: rgba(255, 255, 255, 0.03);
+    --surface-light: rgba(255, 255, 255, 0.06);
+    --background-color: #0A0A0F;
 }
 
 * {
@@ -1029,4 +1035,22 @@ button.btn-small {
     opacity: 1;
     transform: none;
     visibility: visible;
+}
+
+/* Rendimiento: content-visibility para secciones largas fuera del viewport */
+.seo-content,
+.deep-analysis,
+.special-tools {
+    content-visibility: auto;
+    contain-intrinsic-size: 0 500px;
+}
+
+/* Mejora de rendimiento de fuentes */
+@font-face {
+    font-family: 'DM Sans';
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Syne';
+    font-display: swap;
 }
