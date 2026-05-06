@@ -1,4 +1,19 @@
+# General crawlers — allow everything
 User-agent: *
 Allow: /
+Disallow:
 
+# Google AdSense crawler — must be explicitly allowed
+User-agent: AdsBot-Google
+Allow: /
+
+# Google image indexing — required for article images
+User-agent: Googlebot-Image
+Allow: /
+
+# Google Mobile AdSense crawler
+User-agent: AdsBot-Google-Mobile
+Allow: /
+
+# Sitemap location
 Sitemap: https://textcounter.online/sitemap.xml

@@ -25,12 +25,44 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Article","headline":"Tiempo de Lectura: Cómo Calcularlo y Por Qué Ponerlo en tu Blog","author":{"@type":"Person","name":"Oihan Mora"},"publisher":{"@type":"Organization","name":"WordCount Pro","url":"https://textcounter.online"},"url":"https://textcounter.online/articulos/tiempo-lectura.html","inLanguage":"es","datePublished":"2026-05-06","dateModified":"2026-05-06"}
 </script>
+
+<style>
+/* Breadcrumb */
+.breadcrumb-nav{padding:1rem 0 0;max-width:800px;margin:0 auto;padding-left:2rem;padding-right:2rem;font-size:0.85rem;color:var(--text-muted);}
+.breadcrumb-nav a{color:var(--text-muted);text-decoration:none;transition:color 0.2s;}
+.breadcrumb-nav a:hover{color:var(--accent-light);}
+.breadcrumb-nav span.sep{margin:0 0.4rem;}
+/* Author bio */
+.author-bio{display:flex;gap:1.25rem;align-items:flex-start;padding:1.5rem;background:var(--glass-bg);border:1px solid var(--glass-border);border-radius:12px;margin:3rem 0 2rem;}
+.author-avatar{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#6C63FF,#a855f7);display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-weight:800;font-size:1.1rem;color:white;flex-shrink:0;}
+.author-info{flex:1;}
+.author-name{font-weight:700;color:var(--text-primary);font-size:1rem;}
+.author-role{font-size:0.78rem;color:var(--accent-light);margin:0.15rem 0 0.4rem;}
+.author-desc{font-size:0.85rem;color:var(--text-secondary);line-height:1.6;margin-bottom:0.5rem;}
+.author-link{font-size:0.82rem;color:var(--accent-light);text-decoration:none;font-weight:600;}
+.author-link:hover{text-decoration:underline;}
+/* Related articles */
+.related-articles{margin-top:3rem;border-top:1px solid rgba(255,255,255,0.08);padding-top:2rem;}
+.related-articles h3{font-family:'Syne',sans-serif;font-size:1.15rem;margin-bottom:1.25rem;color:var(--text-primary);}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;}
+.related-card{background:var(--glass-bg);border:1px solid var(--glass-border);border-radius:10px;padding:1.1rem;text-decoration:none;transition:border-color 0.2s,transform 0.2s;}
+.related-card:hover{border-color:var(--accent-color);transform:translateY(-2px);}
+.related-cat{font-size:0.72rem;text-transform:uppercase;letter-spacing:0.05em;color:var(--accent-light);font-weight:700;margin-bottom:0.4rem;}
+.related-title{font-size:0.88rem;color:var(--text-primary);line-height:1.45;font-weight:600;}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+  {"@type":"ListItem","position":1,"name":"Inicio","item":"https://textcounter.online/"},
+  {"@type":"ListItem","position":2,"name":"Blog","item":"https://textcounter.online/blog.html"},
+  {"@type":"ListItem","position":3,"name":"Tiempo de Lectura: Cómo Calcularlo y Por Qué Ponerlo en tu Blog","item":"https://textcounter.online/articulos/tiempo-lectura.html"}
+]}
+</script>
 </head>
 <body>
 <header class="site-header"><div class="header-container">
 <div class="logo"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg>
-<a href="../../index.html" style="color:white;text-decoration:none;">WordCount Pro</a></div>
-<nav class="main-nav"><a href="../../index.html">Herramienta</a><a href="../../blog.html">Blog</a><a href="../../about.html">Nosotros</a>
+<a href="../index.html" style="color:white;text-decoration:none;">WordCount Pro</a></div>
+<nav class="main-nav"><a href="../index.html">Herramienta</a><a href="../blog.html">Blog</a><a href="../about.html">Nosotros</a>
 <a href="https://textcounter.online/en/articulos/reading-time.html" class="lang-switch" style="margin-left:1rem;border-left:1px solid #333;padding-left:1rem;text-decoration:none;">🇺🇸 English</a></nav>
 </div></header>
 
@@ -43,6 +75,10 @@
 </header>
 
 <div class="ad-slot" style="margin:2rem 0;"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9029981012128379" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
+<figure style="margin:2rem 0;text-align:center;">
+  <img src="../img/tiempo-lectura-wpm.png" alt="Comparativa de velocidades de lectura y locución: blog 200 WPM, podcast 150 WPM, TED 130 WPM, audiolibro 160 WPM" style="max-width:100%;border-radius:12px;border:1px solid rgba(255,255,255,0.08);" loading="lazy" width="800" height="500">
+  <figcaption style="margin-top:0.6rem;font-size:0.82rem;color:var(--text-muted);font-style:italic;">Velocidades de referencia por contexto — usa 200 WPM para estimar el tiempo de lectura de un blog</figcaption>
+</figure>
 
 <div style="line-height:1.85;font-size:1.05rem;color:var(--text-primary);">
 
@@ -178,7 +214,21 @@
     <li><strong>No pongas tiempos de menos de 2 minutos.</strong> Un artículo de "1 min" parece un tweet, no un artículo. Si tienes 300 palabras, o añades contenido o no muestres el tiempo.</li>
 </ul>
 
-<h2 style="font-family:'Syne',sans-serif;margin-top:2.5rem;">Preguntas frecuentes</h2>
+
+<div style="margin:2.5rem 0;">
+  <h3 style="font-family:'Syne',sans-serif;font-size:1rem;color:var(--accent-light);text-transform:uppercase;letter-spacing:0.05em;margin-bottom:0.75rem;">📺 Vídeo recomendado</h3>
+  <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;border:1px solid rgba(255,255,255,0.08);">
+    <iframe
+      src="https://www.youtube.com/embed/fXd0MKqCbEk?rel=0&modestbranding=1"
+      title="Cómo Calcular el Tiempo de Lectura de tus Artículos"
+      style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
+      loading="lazy"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  </div>
+  <p style="font-size:0.82rem;color:var(--text-muted);margin-top:0.5rem;font-style:italic;">Cómo Calcular el Tiempo de Lectura de tus Artículos</p>
+</div><h2 style="font-family:'Syne',sans-serif;margin-top:2.5rem;">Preguntas frecuentes</h2>
 
 <div style="margin-bottom:1.5rem;">
 <h3 style="font-size:1.1rem;margin-bottom:0.5rem;">¿El tiempo de lectura debería contar solo el cuerpo del texto o también los títulos?</h3>
@@ -208,18 +258,19 @@
 </div>
 
 <div style="margin-top:4rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,0.1);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;">
-<a href="../../blog.html" style="color:var(--primary-color);text-decoration:none;font-weight:bold;">← Volver al Blog</a>
+<a href="../blog.html" style="color:var(--primary-color);text-decoration:none;font-weight:bold;">← Volver al Blog</a>
 <a href="../index.html" style="color:white;background:var(--primary-color);padding:0.6rem 1.4rem;border-radius:8px;text-decoration:none;font-weight:600;">Calcular tiempo de lectura →</a>
 </div>
 </article>
 </main>
 
 <footer class="site-footer"><div class="footer-content"><div class="footer-links">
-<a href="../../blog.html">Blog</a>
-<a href="../../about.html">Nosotros</a>
-<a href="../../privacy.html">Privacidad</a>
-<a href="../../terms.html">Términos</a>
-<a href="../../contact.html">Contacto</a>
-</div><p>&copy; 2026 WordCount Pro. Todos los derechos reservados. | <a href="../../sitemap.xml" style="color:var(--text-muted);">Sitemap</a></p></div></footer>
+<a href="../blog.html">Blog</a>
+<a href="../about.html">Nosotros</a>
+<a href="../editorial-policy.html">Política Editorial</a>
+<a href="../privacy.html">Privacidad</a>
+<a href="../terms.html">Términos</a>
+<a href="../contact.html">Contacto</a>
+</div><p>&copy; 2026 WordCount Pro. Todos los derechos reservados. | <a href="../sitemap.xml" style="color:var(--text-muted);">Sitemap</a></p></div></footer>
 <script src="../cookie-consent.js"></script>
 </body></html>
