@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 – Página no encontrada | WordCount Pro</title>
+  <meta name="description" content="La página que buscas no existe. Vuelve al inicio o visita nuestro blog sobre escritura y SEO.">
+  <meta name="robots" content="noindex, follow">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --primary: #6C63FF;
+      --primary-light: #8B85FF;
+      --bg: #0f0e1a;
+      --surface: rgba(255,255,255,0.04);
+      --border: rgba(255,255,255,0.08);
+      --text: #e2e8f0;
+      --text-muted: #94a3b8;
+    }
+
+    html, body {
+      height: 100%;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Animated background */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 60% 50% at 20% 20%, rgba(108,99,255,0.12) 0%, transparent 70%),
+        radial-gradient(ellipse 50% 40% at 80% 80%, rgba(139,133,255,0.08) 0%, transparent 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    /* Glitch 404 number */
+    .error-code {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(6rem, 20vw, 12rem);
+      font-weight: 800;
+      line-height: 1;
+      background: linear-gradient(135deg, var(--primary-light) 0%, #a78bfa 50%, var(--primary) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      position: relative;
+      animation: float 4s ease-in-out infinite;
+      margin-bottom: 0.5rem;
+    }
+
+    .error-code::after {
+      content: '404';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(108,99,255,0.3) 0%, transparent 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      filter: blur(20px);
+      z-index: -1;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-12px); }
+    }
+
+    .cursor-blink {
+      display: inline-block;
+      width: 3px;
+      height: clamp(3rem, 10vw, 6rem);
+      background: var(--primary);
+      border-radius: 2px;
+      animation: blink 1s step-end infinite;
+      vertical-align: bottom;
+      margin-left: 8px;
+      position: relative;
+      top: -0.1em;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    .error-title {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(1.3rem, 4vw, 2rem);
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+
+    .error-desc {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      max-width: 480px;
+      line-height: 1.8;
+      margin-bottom: 2.5rem;
+    }
+
+    /* Card with links */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem;
+      max-width: 520px;
+      width: 100%;
+      margin-bottom: 2rem;
+      backdrop-filter: blur(12px);
+    }
+
+    .card-title {
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--primary-light);
+      margin-bottom: 1.25rem;
+    }
+
+    .link-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+    }
+
+    .page-link {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.85rem 1rem;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.2s ease;
+    }
+
+    .page-link:hover {
+      background: rgba(108,99,255,0.12);
+      border-color: rgba(108,99,255,0.4);
+      color: var(--primary-light);
+      transform: translateY(-2px);
+    }
+
+    .page-link .icon {
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    /* Primary CTA button */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.9rem 2rem;
+      background: var(--primary);
+      color: #fff;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: all 0.2s ease;
+      box-shadow: 0 4px 20px rgba(108,99,255,0.3);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-light);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(108,99,255,0.4);
+    }
+
+    /* Language switcher */
+    .lang-bar {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .lang-btn {
+      padding: 0.4rem 1rem;
+      border-radius: 20px;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .lang-btn.active, .lang-btn:hover {
+      background: rgba(108,99,255,0.15);
+      border-color: var(--primary);
+      color: var(--primary-light);
+    }
+
+    .divider {
+      width: 40px;
+      height: 2px;
+      background: linear-gradient(90deg, var(--primary), transparent);
+      border-radius: 2px;
+      margin: 0 auto 2rem;
+    }
+
+    @media (max-width: 480px) {
+      .link-grid { grid-template-columns: 1fr; }
+      .error-code { font-size: 5rem; }
+    }
+  </style>
+  <!-- Google Analytics GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1Y6R310GDP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-1Y6R310GDP');
+  </script>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Language toggle -->
+    <div class="lang-bar">
+      <span class="lang-btn active" id="btn-es" onclick="setLang('es')">🇪🇸 Español</span>
+      <span class="lang-btn" id="btn-en" onclick="setLang('en')">🇬🇧 English</span>
+    </div>
+
+    <!-- 404 number with animated cursor -->
+    <div class="error-code">404<span class="cursor-blink"></span></div>
+
+    <div class="divider"></div>
+
+    <!-- ES content -->
+    <div id="content-es">
+      <h1 class="error-title">Página no encontrada</h1>
+      <p class="error-desc">La URL que intentas visitar no existe o ha sido movida. Puede que hayas seguido un enlace antiguo o escrito mal la dirección.</p>
+
+      <div class="card">
+        <div class="card-title">¿Adónde quieres ir?</div>
+        <div class="link-grid">
+          <a href="/index.html" class="page-link"><span class="icon">🔠</span>Contador de palabras</a>
+          <a href="/blog.html" class="page-link"><span class="icon">📝</span>Blog de escritura</a>
+          <a href="/about.html" class="page-link"><span class="icon">👤</span>Sobre nosotros</a>
+          <a href="/contact.html" class="page-link"><span class="icon">✉️</span>Contacto</a>
+          <a href="/articulos/legibilidad.html" class="page-link"><span class="icon">📖</span>Legibilidad</a>
+          <a href="/articulos/seo-densidad.html" class="page-link"><span class="icon">🔍</span>SEO Densidad</a>
+        </div>
+      </div>
+
+      <a href="/index.html" class="btn-primary">
+        ← Volver al inicio
+      </a>
+    </div>
+
+    <!-- EN content (hidden by default) -->
+    <div id="content-en" style="display:none;">
+      <h1 class="error-title">Page Not Found</h1>
+      <p class="error-desc">The URL you're trying to visit doesn't exist or has been moved. You may have followed an old link or mistyped the address.</p>
+
+      <div class="card">
+        <div class="card-title">Where do you want to go?</div>
+        <div class="link-grid">
+          <a href="/en/index.html" class="page-link"><span class="icon">🔠</span>Word Counter</a>
+          <a href="/en/blog.html" class="page-link"><span class="icon">📝</span>Writing Blog</a>
+          <a href="/en/about.html" class="page-link"><span class="icon">👤</span>About Us</a>
+          <a href="/en/contact.html" class="page-link"><span class="icon">✉️</span>Contact</a>
+          <a href="/en/articulos/legibilidad.html" class="page-link"><span class="icon">📖</span>Readability</a>
+          <a href="/en/articulos/seo-densidad.html" class="page-link"><span class="icon">🔍</span>SEO Density</a>
+        </div>
+      </div>
+
+      <a href="/en/index.html" class="btn-primary">
+        ← Back to Home
+      </a>
+    </div>
+
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-es').style.display = lang === 'es' ? 'block' : 'none';
+      document.getElementById('content-en').style.display = lang === 'en' ? 'block' : 'none';
+      document.getElementById('btn-es').className = 'lang-btn' + (lang === 'es' ? ' active' : '');
+      document.getElementById('btn-en').className = 'lang-btn' + (lang === 'en' ? ' active' : '');
+      document.documentElement.lang = lang;
+      document.title = lang === 'en'
+        ? '404 – Page Not Found | WordCount Pro'
+        : '404 – Página no encontrada | WordCount Pro';
+    }
+
+    // Auto-detect language from browser
+    const userLang = navigator.language || navigator.userLanguage;
+    if (userLang && userLang.startsWith('en')) setLang('en');
+  </script>
+</body>
+</html>
