@@ -5,7 +5,7 @@
   <!-- Páginas principales ES -->
   <url>
     <loc>https://textcounter.online/</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://textcounter.online/"/>
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://textcounter.online/blog.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://textcounter.online/blog.html"/>
@@ -21,7 +21,7 @@
   </url>
   <url>
     <loc>https://textcounter.online/about.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://textcounter.online/about.html"/>
@@ -29,7 +29,7 @@
   </url>
   <url>
     <loc>https://textcounter.online/privacy.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://textcounter.online/privacy.html"/>
@@ -37,15 +37,23 @@
   </url>
   <url>
     <loc>https://textcounter.online/terms.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://textcounter.online/terms.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://textcounter.online/en/terms.html"/>
   </url>
   <url>
+    <loc>https://textcounter.online/disclaimer.html</loc>
+    <lastmod>2026-05-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://textcounter.online/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://textcounter.online/en/disclaimer.html"/>
+  </url>
+  <url>
     <loc>https://textcounter.online/contact.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://textcounter.online/contact.html"/>
@@ -53,7 +61,7 @@
   </url>
   <url>
     <loc>https://textcounter.online/editorial-policy.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://textcounter.online/editorial-policy.html"/>
@@ -63,25 +71,25 @@
   <!-- Páginas principales EN -->
   <url>
     <loc>https://textcounter.online/en/</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://textcounter.online/en/blog.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://textcounter.online/en/about.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://textcounter.online/en/editorial-policy.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://textcounter.online/en/editorial-policy.html"/>
@@ -89,19 +97,19 @@
   </url>
   <url>
     <loc>https://textcounter.online/en/privacy.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://textcounter.online/en/terms.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://textcounter.online/en/contact.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -109,7 +117,7 @@
   <!-- Artículos ES -->
   <url>
     <loc>https://textcounter.online/articulos/seo-densidad.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://textcounter.online/articulos/seo-densidad.html"/>
@@ -117,7 +125,7 @@
   </url>
   <url>
     <loc>https://textcounter.online/articulos/legibilidad.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://textcounter.online/articulos/legibilidad.html"/>
@@ -125,7 +133,7 @@
   </url>
   <url>
     <loc>https://textcounter.online/articulos/tiempo-lectura.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://textcounter.online/articulos/tiempo-lectura.html"/>
@@ -133,7 +141,7 @@
   </url>
   <url>
     <loc>https://textcounter.online/articulos/tamano-blog-adsense.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://textcounter.online/articulos/tamano-blog-adsense.html"/>
@@ -141,7 +149,7 @@
   </url>
   <url>
     <loc>https://textcounter.online/articulos/limites-sociales.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://textcounter.online/articulos/limites-sociales.html"/>
@@ -149,7 +157,7 @@
   </url>
   <url>
     <loc>https://textcounter.online/articulos/limites-instagram.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://textcounter.online/articulos/limites-instagram.html"/>
@@ -157,7 +165,7 @@
   </url>
   <url>
     <loc>https://textcounter.online/articulos/hashtags-tiktok.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://textcounter.online/articulos/hashtags-tiktok.html"/>
@@ -165,7 +173,7 @@
   </url>
   <url>
     <loc>https://textcounter.online/articulos/palabras-ensayo-universitario.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://textcounter.online/articulos/palabras-ensayo-universitario.html"/>
@@ -173,7 +181,7 @@
   </url>
   <url>
     <loc>https://textcounter.online/articulos/escribir-1000-palabras.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://textcounter.online/articulos/escribir-1000-palabras.html"/>
@@ -181,7 +189,7 @@
   </url>
   <url>
     <loc>https://textcounter.online/articulos/caracteres-vs-palabras.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://textcounter.online/articulos/caracteres-vs-palabras.html"/>
@@ -191,61 +199,61 @@
   <!-- Artículos EN -->
   <url>
     <loc>https://textcounter.online/en/articulos/seo-densidad.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://textcounter.online/en/articulos/legibilidad.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://textcounter.online/en/articulos/reading-time.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://textcounter.online/en/articulos/blog-post-length-adsense.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://textcounter.online/en/articulos/limites-sociales.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://textcounter.online/en/articulos/instagram-limits.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://textcounter.online/en/articulos/tiktok-hashtags.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://textcounter.online/en/articulos/college-essay-word-count.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://textcounter.online/en/articulos/write-1000-words-day.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://textcounter.online/en/articulos/characters-vs-words.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
