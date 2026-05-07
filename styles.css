@@ -138,10 +138,10 @@ a:hover {
 
 /* Ad Slots Placeholders */
 .ad-slot {
+    display: none !important; /* Oculto temporalmente hasta aprobación de AdSense */
     background: var(--glass-bg);
     border: 1px dashed var(--glass-border);
     border-radius: var(--border-radius-md);
-    display: flex;
     align-items: center;
     justify-content: center;
     color: var(--text-muted);
