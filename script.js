@@ -230,6 +230,78 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         checkKeywordDensity();
+        analyzeEEAT();
+    }
+
+    function analyzeEEAT() {
+        const text = editor.value;
+        if (!text) {
+            document.getElementById('eeat-score').innerText = '100%';
+            document.getElementById('ai-phrases-count').innerText = '0';
+            document.getElementById('human-pronouns-count').innerText = '0';
+            document.getElementById('ai-phrases-list').innerHTML = '<li>No se han detectado patrones de ChatGPT.</li>';
+            document.getElementById('human-pronouns-list').innerText = '-';
+            return;
+        }
+
+        const currentLang = setLanguage.value;
+        let aiPhrases = [];
+        let humanPronouns = [];
+
+        if (currentLang === 'es') {
+            aiPhrases = ['en resumen', 'en conclusión', 'en el acelerado mundo', 'paisaje digital', 'es crucial', 'es imperativo', 'adentrémonos', 'sumerjámonos', 'tapiz', 'sinergia', 'en última instancia', 'reino de', 'el panorama de', 'es importante notar', 'cabe destacar', 'desbloquear el potencial'];
+            humanPronouns = ['yo', 'mi', 'me', 'conmigo', 'nosotros', 'nuestro', 'nuestra'];
+        } else {
+            aiPhrases = ['in conclusion', 'in summary', 'in today\'s fast-paced', 'digital landscape', 'it is crucial', 'it is imperative', 'delve into', 'dive into', 'tapestry', 'synergy', 'ultimately', 'realm of', 'landscape of', 'it is important to note', 'worth noting', 'unlock the potential'];
+            humanPronouns = ['i', 'my', 'me', 'we', 'our', 'us', 'mine'];
+        }
+
+        const textLower = text.toLowerCase();
+        let foundAiPhrases = [];
+        aiPhrases.forEach(phrase => {
+            if (textLower.includes(phrase)) {
+                foundAiPhrases.push(phrase);
+            }
+        });
+
+        // Contar pronombres como palabras exactas
+        const words = textLower.match(/[a-záéíóúñü]+/g) || [];
+        let pronounCount = 0;
+        words.forEach(w => {
+            if (humanPronouns.includes(w)) pronounCount++;
+        });
+
+        // Actualizar UI
+        document.getElementById('ai-phrases-count').innerText = foundAiPhrases.length;
+        document.getElementById('human-pronouns-count').innerText = pronounCount;
+
+        const aiList = document.getElementById('ai-phrases-list');
+        if (foundAiPhrases.length > 0) {
+            aiList.innerHTML = foundAiPhrases.map(p => `<li>"${p}"</li>`).join('');
+        } else {
+            aiList.innerHTML = '<li>No se han detectado patrones de ChatGPT.</li>';
+        }
+
+        document.getElementById('human-pronouns-list').innerText = pronounCount > 0 ? 'Se detecta voz personal en el texto.' : 'No se detecta voz personal (texto impersonal).';
+
+        // Calcular Score (Fórmula simple: Base 100, -10 por cada frase IA, +5 por cada pronombre, min 0, max 100)
+        let score = 100 - (foundAiPhrases.length * 10) + (Math.min(pronounCount, 10) * 2);
+        score = Math.max(0, Math.min(100, score));
+
+        const scoreEl = document.getElementById('eeat-score');
+        const msgEl = document.getElementById('eeat-message');
+        scoreEl.innerText = `${score}%`;
+
+        if (score >= 90) {
+            scoreEl.style.color = '#22c55e';
+            msgEl.innerText = 'Texto altamente natural. Buen E-E-A-T.';
+        } else if (score >= 70) {
+            scoreEl.style.color = '#f59e0b';
+            msgEl.innerText = 'Texto aceptable. Podría sonar un poco robótico.';
+        } else {
+            scoreEl.style.color = '#ef4444';
+            msgEl.innerText = '¡Alerta! Parece generado por IA. Riesgo de "Low Value Content".';
+        }
     }
 
     function resetDeepAnalysis() {
@@ -239,6 +311,13 @@ document.addEventListener('DOMContentLoaded', () => {
         document.getElementById('read-level').innerText = 'N/A';
         document.getElementById('read-badge').className = 'badge';
         document.getElementById('read-badge').innerText = 'N/A';
+        
+        document.getElementById('eeat-score').innerText = '100%';
+        document.getElementById('eeat-message').innerText = 'Texto altamente natural.';
+        document.getElementById('ai-phrases-count').innerText = '0';
+        document.getElementById('human-pronouns-count').innerText = '0';
+        document.getElementById('ai-phrases-list').innerHTML = '<li>No se han detectado patrones de ChatGPT.</li>';
+        document.getElementById('human-pronouns-list').innerText = '-';
     }
 
     function renderTopWords(topWords, totalWords) {

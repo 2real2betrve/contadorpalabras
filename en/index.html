@@ -319,6 +319,7 @@
                         <button class="tab-btn" data-target="tab-lorem">Lorem Ipsum</button>
                         <button class="tab-btn" data-target="tab-converter">Converter</button>
                         <button class="tab-btn" data-target="tab-export">Export</button>
+                        <button class="tab-btn" data-target="tab-eeat" style="color: var(--accent-light); font-weight: bold; border-color: var(--accent-color);">Anti-AI Auditor</button>
                     </div>
 
                     <div class="tab-content active" id="tab-limits">
@@ -396,6 +397,34 @@
                             <button class="conv-btn" id="exp-json">💻 Download JSON</button>
                             <button class="conv-btn" id="exp-md">📝 Copy Stats (MD)</button>
                             <button class="conv-btn" id="exp-share">🔗 Share Stats</button>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="tab-eeat">
+                        <div style="background: rgba(108, 99, 255, 0.05); border: 1px solid var(--accent-color); border-radius: 12px; padding: 1.5rem; text-align: center; margin-bottom: 1.5rem;">
+                            <h3 style="color: var(--accent-color); margin-top: 0; font-family: 'Syne', sans-serif;">Humanity Score (E-E-A-T)</h3>
+                            <div style="font-size: 3rem; font-weight: 800; color: var(--text-primary); margin: 0.5rem 0;" id="eeat-score">100%</div>
+                            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 0;" id="eeat-message">Highly natural text.</p>
+                        </div>
+                        
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                            <div style="background: var(--surface-light); padding: 1.2rem; border-radius: 10px;">
+                                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                                    <h4 style="margin: 0; color: #ef4444; font-size: 0.95rem;">AI Phrases Detected</h4>
+                                    <span id="ai-phrases-count" style="background: #ef4444; color: white; padding: 2px 8px; border-radius: 12px; font-size: 0.8rem; font-weight: bold;">0</span>
+                                </div>
+                                <ul id="ai-phrases-list" style="margin: 0; padding-left: 1.2rem; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.6;">
+                                    <li>No ChatGPT patterns detected.</li>
+                                </ul>
+                            </div>
+                            <div style="background: var(--surface-light); padding: 1.2rem; border-radius: 10px;">
+                                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                                    <h4 style="margin: 0; color: #22c55e; font-size: 0.95rem;">Personal Pronouns</h4>
+                                    <span id="human-pronouns-count" style="background: #22c55e; color: white; padding: 2px 8px; border-radius: 12px; font-size: 0.8rem; font-weight: bold;">0</span>
+                                </div>
+                                <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 0.5rem;">Use of <em>I, my, we</em> demonstrates real experience.</p>
+                                <div style="font-size: 0.85rem; color: var(--text-primary); font-weight: bold;" id="human-pronouns-list">-</div>
+                            </div>
                         </div>
                     </div>
                 </section>
